@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ООО Финанс друзья</title>
+    <meta
+      name="description"
+      content="ООО Финанс друзья — стильный лендинг для прозрачного и удобного еженедельного сбора фиксированных взносов внутри компании друзей."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="container">
+          <nav class="topbar" aria-label="Основная навигация">
+            <a class="brand" href="#top">
+              <span class="brand__badge">ООО</span>
+              <span class="brand__name">Финанс друзья</span>
+            </a>
+            <button class="button button--ghost button--small" type="button" data-scroll-target="contribution">
+              Плановый сбор
+            </button>
+          </nav>
+        </div>
+
+        <div class="container hero__layout" id="top">
+          <div class="hero__content" data-hero-item>
+            <p class="eyebrow">Внутренний фонд стратегического оптимизма</p>
+            <h1>ООО Финанс друзья</h1>
+            <p class="hero__lead">
+              Дружеский сайт для удобного еженедельного сбора денег внутри компании друзей: спокойно, прозрачно и без переписки на
+              73 сообщения.
+            </p>
+            <p class="hero__text">
+              Здесь фиксированные взносы видны сразу, правила понятны заранее, а вопрос “скинуться на пиво” решается быстрее, чем
+              кто-то успеет предложить завести новую таблицу.
+            </p>
+
+            <div class="hero__actions">
+              <button class="button button--primary" type="button" data-scroll-target="contribution">
+                Скинуться на пиво
+              </button>
+              <a class="button button--ghost" href="#about">О проекте</a>
+            </div>
+
+            <div class="hero__stats" aria-label="Ключевые параметры сервиса">
+              <article class="stat-card">
+                <span class="stat-card__value">500 ₽</span>
+                <span class="stat-card__label">Базовый еженедельный взнос</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">1 клик</span>
+                <span class="stat-card__label">Чтобы вступить в финансовую солидарность</span>
+              </article>
+              <article class="stat-card">
+                <span class="stat-card__value">0 драм</span>
+                <span class="stat-card__label">Если все заранее видят правила игры</span>
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-card" data-hero-item aria-label="Карточка текущего сбора">
+            <div class="hero-card__status">
+              <span class="status-dot" aria-hidden="true"></span>
+              Еженедельный сбор открыт
+            </div>
+            <p class="hero-card__caption">Регламент добровольно-обязательной дружелюбности</p>
+            <div class="hero-card__amount">500 ₽</div>
+            <p class="hero-card__text">
+              Стандартный дружеский взнос. Сумма уже согласована рынком, настроением и пятничной ответственностью.
+            </p>
+            <ul class="hero-card__list">
+              <li>Фиксированная сумма без сюрпризов</li>
+              <li>Понятный формат для своей компании</li>
+              <li>Прозрачный сбор без ручного учета в чате</li>
+            </ul>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section reveal" id="about">
+          <div class="container section__layout">
+            <div class="section-heading">
+              <p class="eyebrow">О проекте</p>
+              <h2>Шуточно-деловой сервис, который surprisingly работает</h2>
+              <p>
+                «ООО Финанс друзья» — это внутренний сервис для компании друзей, где взносы собираются на общую цель без лишней
+                церемонии. Формально почти корпоративно, по факту удобно и по-человечески.
+              </p>
+            </div>
+
+            <div class="about-grid">
+              <article class="info-card">
+                <h3>Просто</h3>
+                <p>Участники скидываются на общую цель фиксированной суммой. Никто не пересчитывает “по сколько там осталось”.</p>
+              </article>
+              <article class="info-card">
+                <h3>Прозрачно</h3>
+                <p>Сразу понятно, кто участвует, сколько вносится и почему сбор выглядит серьезнее, чем он есть на самом деле.</p>
+              </article>
+              <article class="info-card">
+                <h3>По-дружески</h3>
+                <p>Никакой казенщины: только удобство, нормальный визуал и атмосфера, в которой хочется нажать кнопку без торга.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--contrast reveal" id="contribution">
+          <div class="container">
+            <div class="section-heading section-heading--centered">
+              <p class="eyebrow">Выбор суммы</p>
+              <h2>Сумма по умолчанию уже готова к утверждению</h2>
+              <p>
+                Основной сценарий простой: выбираем взнос, подтверждаем участие и продолжаем выглядеть как люди с финансовой
+                дисциплиной.
+              </p>
+            </div>
+
+            <div class="contribution">
+              <div class="amounts" role="group" aria-label="Варианты суммы взноса">
+                <button
+                  class="amount-card"
+                  type="button"
+                  data-amount="300"
+                  data-note="Минимум бюрократии, максимум участия."
+                  aria-pressed="false"
+                >
+                  <span class="amount-card__label">Легкий вход</span>
+                  <span class="amount-card__value">300 ₽</span>
+                  <span class="amount-card__text">Для тех, кто пришел пораньше, но осторожно.</span>
+                </button>
+                <button
+                  class="amount-card is-selected"
+                  type="button"
+                  data-amount="500"
+                  data-note="Стандартный дружеский взнос."
+                  aria-pressed="true"
+                >
+                  <span class="amount-card__badge">По умолчанию</span>
+                  <span class="amount-card__label">Базовый пакет</span>
+                  <span class="amount-card__value">500 ₽</span>
+                  <span class="amount-card__text">Стандартный дружеский взнос</span>
+                </button>
+                <button
+                  class="amount-card"
+                  type="button"
+                  data-amount="700"
+                  data-note="С запасом на оптимизм и вторую волну энтузиазма."
+                  aria-pressed="false"
+                >
+                  <span class="amount-card__label">Расширенный фонд</span>
+                  <span class="amount-card__value">700 ₽</span>
+                  <span class="amount-card__text">Для тех, кто голосует рублем за хороший вечер.</span>
+                </button>
+              </div>
+
+              <aside class="payment-card" aria-label="Подтверждение взноса">
+                <p class="payment-card__caption">Текущий выбранный взнос</p>
+                <div class="payment-card__amount" id="selectedAmount">500 ₽</div>
+                <p class="payment-card__note" id="selectedNote">Стандартный дружеский взнос.</p>
+                <button class="button button--primary button--wide" id="confirmContribution" type="button">
+                  Подтвердить взнос
+                </button>
+                <p class="status-message" id="statusMessage" aria-live="polite">
+                  Сбор открыт. Осталось нажать кнопку с уверенным выражением лица.
+                </p>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="benefits">
+          <div class="container">
+            <div class="section-heading section-heading--centered">
+              <p class="eyebrow">Преимущества</p>
+              <h2>Почему это удобнее обычного “ну что, кто переводит?”</h2>
+            </div>
+
+            <div class="benefits-grid">
+              <article class="benefit-card">
+                <div class="benefit-card__index">01</div>
+                <h3>Быстрое участие</h3>
+                <p>Пара кликов вместо обсуждения в чате, которое внезапно превращается в мини-проект.</p>
+              </article>
+              <article class="benefit-card">
+                <div class="benefit-card__index">02</div>
+                <h3>Прозрачный сбор</h3>
+                <p>Все видят понятные правила и сумму взноса, поэтому вопросов меньше, доверия больше.</p>
+              </article>
+              <article class="benefit-card">
+                <div class="benefit-card__index">03</div>
+                <h3>Фиксированная сумма</h3>
+                <p>500 ₽ по умолчанию экономят время и убирают любимый диалог “а по сколько скидываемся?”.</p>
+              </article>
+              <article class="benefit-card">
+                <div class="benefit-card__index">04</div>
+                <h3>Удобно для своей компании</h3>
+                <p>Сервис ощущается внутренним и дружеским, а не очередной формой, случайно приехавшей из 2014 года.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="container">
+            <div class="cta-card">
+              <div>
+                <p class="eyebrow">Финальный CTA</p>
+                <h2>Формально: подтверждение участия. Неформально: пора скинуться на пиво.</h2>
+                <p>
+                  Все уже подготовлено: сумма понятна, интерфейс не спорит с пользователем, атмосфера деловая ровно настолько, насколько
+                  нужно для хорошей компании.
+                </p>
+              </div>
+              <button class="button button--primary" type="button" data-scroll-target="contribution">Скинуться на пиво</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer__content">
+          <p>ООО Финанс друзья</p>
+          <p>Финансовая дисциплина начинается с пива</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
